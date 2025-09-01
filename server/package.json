@@ -1,0 +1,32 @@
+{
+  "scripts": {
+    "start": "nest start",
+    "start:dev":"nest start -watch",
+    "build":"nest build",
+    "prisma:studio":"prisma studio",
+    "prisma:migrate":"prisma migrate dev",
+    "prisma:generate":"prisma generate"
+  },
+  "dependencies": {
+    "@nestjs/apollo": "^13.1.0",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/graphql": "^13.1.0",
+    "@nestjs/jwt": "^11.0.0",
+    "@nestjs/passport": "^11.0.5",
+    "@prisma/client": "^6.15.0",
+    "@supabase/supabase-js": "^2.56.1",
+    "apollo-server-express": "^3.13.0",
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "graphql": "^16.11.0",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "postgres": "^3.4.7",
+    "prisma": "^6.15.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/passport-jwt": "^4.0.1"
+  }
+}
